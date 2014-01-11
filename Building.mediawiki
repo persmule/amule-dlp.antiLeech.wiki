@@ -6,9 +6,9 @@ DLP, 就是 Dynamic Leech Protect, 动态吸血保护。所谓*动态*，就是�
 
 目前， amule-dlp 有一个开发分支在进行真正可以动态加载的 antiLeech 的开发。欲知详情，请移步[[https://github.com/persmule/amule-dlp]]
 
-*目前 libantiLeech 只在 GNU/Linux 下测试，但在 Mac OS X 下经过适当修改也可用。*
+*目前 libantiLeech 只在 GNU/Linux 下测试，但在 Mac OS X 下经过适当修改也可用（我在一年前成功实现过一次，但忘了方法，：-p）。*
 
-*libantiLeech is only tested under GNU/Linux at present，but can also be used under Mac OS X with proper modification.*
+*libantiLeech is only tested under GNU/Linux at present，but can also be used under Mac OS X with proper modification(I have done it successfully one year ago, but I forget how, :-p).*
 
 = 获得源代码 =
 动态加载的 amule-dlp 被分为两个部分，一为 amule-dlp, 包括了 amule 代码和用于加载 libantiLeech 的代码；另一部分为 libantiLeech, 包括绝大多数用于检测吸血骡的代码。我们需要分别取出这两个部分的代码。
